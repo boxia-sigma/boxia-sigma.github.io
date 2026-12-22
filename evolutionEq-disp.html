@@ -1,0 +1,275 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title> Perspectives-Dispersive </title>
+		<script type="text/x-mathjax-config">
+  			MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
+		</script>
+		<script type="text/javascript" async
+  			src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_CHTML">
+		</script>
+	</head>
+<body
+	style="margin: 50px;
+	background-color: lightblue;
+	color: black;
+	text-aligh:left;
+	border: 1px solid white;
+	padding: 5pt;">
+<h1 style="background-color:green;
+				font-family:Arial;
+				color:red;
+				text-align:center;
+				font-size:200%;"> <strong>Perspectives on evolution equation (dispersion type)</strong> <!--no comments -->
+</h1>
+<p>
+Before I am going to pose my perspectives, I should first indicate these senses in which I mean the solution or we can solve the equation. They are listed as follows (may not 
+in the historical order, nor in the order of the strength in which we mean the solution)
+<ul>
+	<li><strong> Explicit solution</strong>: this is a kind of special solutions. Indeed there are no too many (or even few) equations that can be explicitly solved in the sense that
+	the solution can be represented as the six elementary functions (in the case of ODE, this kind of results was proved by Liouville, but in the case of PDE, I do not know who proved it).
+	 But by using Fourier transform or Laplace transform, we can express many solutions in an integral form. However, the problem is that what we need is the properties of the solution! 
+	 These explicit solutions sometimes do not tell us too much.
+	</li>
+	<li><strong>Approximate solution</strong>: from the name we can know that this is not the exact solution, but in some <strong>sense</strong> or <strong>topology</strong> it
+	 is close to the exact solution. It is this point that inspired us to construct the <strong>abstract spaces</strong> (giving the required topologies), in which the famous
+	  approximation solutions constructed from Picard iteration or Galerkin approximation can converge; </li>
+	<li><strong>Numerical solution</strong>: to obtain these numerical solutions sometimes do not need any theoretical guidance, but as long as we obtain these solutions, 
+	especially the <strong>stability</strong> of these solutions can inspire us to conclude the corresponding theoretical results: e.g. the stability results of NLS with 
+	the energy (slightly) above the ground state by (Kenig-)Merle; </li>
+	<li><strong>Theoretical solution</strong>: in this case, the most famous notion is the <strong>Cauchy theory</strong>, to which most of us have paid attention. And this is 
+	the foot stone to withdraw information "hidden" in the dynamical system associated to the equation. This kind of solutions, has a strong feature that it is continuous in time.
+   It is this element that makes us consider the system as a dynamical system. And solutions with this feature are called <strong>strong solutions</strong>! Indeed there are also many 
+   other notions of solutions, among which are <strong>weak solutions</strong> and <strong>mild solutions</strong>....For these types of solutions, we may have good theory, but there 
+   are still some essential problems in understanding the dynamics: for example, weak solutions to Euler equation are not unique, then what happens (physically)? Up to now, nobody knows!
+   Thus to understand the notion "weak solution" is itself a problem.  
+	</li>
+</ul>
+We would rather say that <strong>to solve</strong> the equation is just the first step to detect the information carried by the equation, than say these relations between these 
+notions of solutions. Why we should care about the information carried by the equation relies on the fact that the equations are derived to model some physical phenomena/process.
+To solve the equation (exactly, it is <strong> to exploit the hidden properties/information beneath the equation</strong>) can, in some sense, help us to verify whether or not the modelling equation is proper/exact. (Here I also recommend you a zoo of PDEs, the unfinished book,
+<a href="http://people.maths.ox.ac.uk/trefethen/pdectb.html"> <strong>PDE COFFEE TABLE BOOK</strong></a>). 
+</p>
+<p>
+Thus it is very reasonable to begin our discussion with Cauchy theory, which is exactly what we do: 
+</p>
+<h2 style="background-color:lightblue;
+				font-family:Arial;
+				color:red;
+				text-align:left;
+				font-size:100%;"> <strong>Local Cauchy theory</strong> <!--no comments -->
+</h2>
+<p>For most evolutionary PDEs (at least these with nonlinearity of power type), we can get local Cauchy theory in Sobolev spaces with sufficiently high regularity (one more remark: here we mainly focus on the \(L^2\)-based Sobolev
+spaces, since elements in these spaces can be distinguished by quantities explicitly linked to energy). However, to achieve the global well-posedness theory, we need to 
+invoke the (local) Cauchy theory in Sobolev space with certain low regularity (e.g. the space with regularity <em>Hamiltonian index</em>). Indeed, by comparing this Hamiltonian index 
+with some <strong>scaling indices</strong> (if there are some), we can divide the equations into three types: energy-subcritical, energy-critical and energy-supercritical. Usually, the 
+equations of the first and the second type are easy to solve, at least locally; the equation of the third type are very difficult to solve (especially globally).
+</p>
+
+<p>
+My ideas, together with some comments, on the local theory are:
+	<ol>
+		<li> The local results to these basic model equations are almost known, while the unknowns are the exact lower bound of the regularity to solve the equations (hence the 
+		regularity of the working spaces is lowering down and down, that is, the working space is becoming bigger and bigger. Corresponding to this, one important topic is to construct
+		 counter examples in some given large space. For example, Bourgain's result on N-S equation in Besov space). In this case, 
+		the modified but equivalent version of the equations comes into play. For example, the Wicked order version of NLS; Tao's gauge-transformed version of Benjamin-Ono equation.
+		Indeed, these transformations inspire people to seek the hidden symmetries of the equations. And these symmetries can be regrouped into <strong>gauge theory</strong>. However,
+		it is now difficult to seek new symmetries or to establish local results for these model equations. Therefore, some guys turn to establish these theories for new equations; 
+		</li>
+		<li>
+		Among these new equations are Maxwell-Klein-Gorden, Yang-Mills, Chern-Simons-Schrodinger.... and also water wave systems. These systems are more geometric/physical, and hence 
+		they have a fruitful gauge theory. For example, for Chern-Simons-Schrodinger systems, there are at least two gauges that can be used to establish the local Cauchy theory 
+		for this system. See the works of Tataru.... and Lim respectively. (Sometimes, we also add some external fields to the equation of the "motion" to expect that this system of 
+		motions might/may/can/must have better/worse behaviours; N-S and MHD, Geodesics and magnetic geodesics are two examples of such modification.) 		
+		</li>
+		<li>
+		Of course, at last I should say something about my topic: using tools from probability theory to establish the local well-posedness. The main idea here is to use integrability to 
+		remedy the low level of regularity. Thus here the main object is to seek a good estimate of high moments of these randomized data, which makes sense the non-linear in the equation
+		direct (if the equations were static) and also these linearly/freely evolved quantity. To achieve the global well-posedness, we need to exploit various "conservation law", including
+		the Hamiltonian, Gibbs measures..... 		
+		</li>
+	</ol>
+	Immediately after we establish the local theory, we would like to see if we also have the global theory. In attempting to achieve this goal, we have a dichotomy (together with 
+	a <em>criteria</em>): <strong>finite time blow up</strong> and <strong>global existence</strong>. Each of these two directions has many things to say. We start with the global 
+	Cauchy theory.
+</p>
+ 
+
+<h2 style="background-color:lightblue;
+				font-family:Arial;
+				color:red;
+				text-align:left;
+				font-size:100%;"> <strong>Global Cauchy theory</strong> <!--no comments -->
+</h2>
+<p>
+To achieve global well-posedness, as we just said in the previous section, we need some "conservation law" argument (There is also an associated topic here, that to seek new quantities that
+are conserved or monotone, see the work by Visciglia). In principle, the lower the regularity of the conserved/monotonicity quantity, the lower the regularity required to solve the equation 
+is (there are also some exceptions, thanks to the fact that the first step is to establish the local theory for the equation in the space of low regularity. Of these exceptions,
+ is the notorious N-S equation). In this process, the largely expected point is to seek some verifiable <strong>criteria</strong>, which allows us to see if the equation can be global
+ well-posed. (there are still many systems that the systems satisfy the global Cauchy theory with no criteria). I would like not to say much about this theory, rather than turn to 
+ <strong>what we expect</strong> after Global Cauchy theory, which sometimes serves as the motivation to establish this global theory.
+</p>
+
+
+<p>
+In the following, we do not need worry about the existence of the dynamics, if there is no specification.
+</p>
+
+<h2 style="background-color:lightblue;
+				font-family:Arial;
+				color:red;
+				text-align:left;
+				font-size:100%;"> <strong>Long time behaviour</strong> <!--no comments -->
+</h2>
+<p>
+As an open word, we begin with the introduction of the notion <strong>orbital stability</strong>: initiated with Cauchy theory, we would like to seek some Lyapunov function such that it
+could control (in certain topology) the difference in the after times by the difference at the beginning; however, as a counter example, we can not do this for soliton solutions of 
+KdV or NLS! Fortunately, at last we found that the solutions to KdV or NLS, with initial data the same energy/mass of the soliton, are winging around the orbit of soliton, which is 
+now known as <strong>orbital stability</strong>. Even now, to seek soliton/solitary solutions and their orbital stability is still a hot topic for some systems. We would not say much
+about this, rather turn to the following properties:
+<ol>
+	<li>
+		<strong>Scattering theory</strong>.	Now suppose we are given the common Schrodinger equation \(i\partial_tu=(-\Delta+V)u=:Hu\), then the scattering theory is to seek the condition 
+		on the potential \(V\) such that we have, in some proper Hilbert space \(\mathcal{H}\)
+		\[
+		\lim_{t\rightarrow\pm\infty}\|e^{-itH}u_0-e^{it\Delta}u_{\pm}\|_{\mathcal{H}}=0  \ \ \ \ \ \ \  \ \ \ \ \ \ \ \ \ \ \ \ \     (a) 
+		\]
+		for some proper data \(u_{\pm}\), that is, in the language of operators, the operators
+		\[
+			\lim_{t\rightarrow\pm\infty}e^{-itH}e^{-it\Delta},\lim_{t\rightarrow\pm\infty}e^{-it\Delta}e^{-itH} \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (b)
+		\]
+		exist and define unitary operators respectively. From these scattering properties, we can conclude that the potential in the equation do <strong>NOT</strong> affect the evolution 
+		of the system much in the large scale of times!! (See Reed-Simon, Volume III for more information.) One more remark here is that, even in the form of matrix operator \(A,B\), 
+		to computer the expression like \(e^Ae^B\) in the form of \(e^{A+B}\) is not an easy job.
+		
+		We now turn to the non-linear case:
+		\[
+			i\partial_tu=-\Delta u+\mu|u|^{p-1}u\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \  \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (c)
+		\]
+		where \(\mu=\pm1\) indicates the defocusing/focusing property of the equation. If we would expect the scattering, we should require a lower bound for \(p\), which is known as 
+		Strauss index. But the main problems here are the mass-critical and energy-critical scattering conjectures, which have been settled down by numerous of mathematicians, like
+		I-team, Killip, Visan, Zhang, Dodson.....Notice that, in view of (b), this would be more interesting (it is just one viewpoint, it is not necessary.) 
+	</li>
+	<li>
+	  <strong>Soliton resolution conjecture</strong>. This conjecture asserts that, the finial state for several dispersive systems, consists of one radiation term (as the scattering state
+	  in the scattering theory), and a finite number of (non-linear) bounded states. From the definition, we can see that it is a generalization of the notion scattering. But indeed it is 
+	  much more difficult to attack. In the case of NLS, only the one dimensional case and these cases in the presence of some potentials are proved. For the commonly seen NLS models, we do
+	  not know much. One remark here is that Tao and his team achieved the goal that the final state goes into a compact attractor, which is a natural generalization of "finite"...
+	  In the case of NLW, the latest and the most advanced result is <a href="http://arxiv.org/abs/1601.01871">here</a>. The main strategy here is the "minimal blow up solution", which is totally 
+	  supported by the "concentration/compactness" technicalities (in my opinion, this is an essential technique thanks to the fact that we can neglect some redundant information). 
+	</li>
+	<li>
+	  <strong>Weak turbulence v.s. complete integrability</strong>. Turbulence is actually chaos/irregularity. In the language of mathematics, we can not measure the higher regularity of aimed objects 
+	  (the chaos/irregularity). For example, the \(\alpha\)-Holder norm (\(\alpha\geq \frac{1}{2}\)) of the Brownian motion whose Holder-regularity is strictly less than $\frac{1}{2}$ is a.s. \(\infty\).		
+	  However, in some case of non-linear equation, the solution are of arbitrarily high regularity, that is smooth, and hence their higher regularity can be measured, mathematically, as 
+	  a finite number. Then the chaotic/irregular behaviour of the system is captured by the growth of the sizes of these higher regularity. This is the so-called <strong>weak turbulence</strong>/<strong>
+	  forward cascade</strong>/<strong>energy transfer from low to high frequencies</strong>. Up to now, the most advanced result in this direction is their work by <a href="http://arxiv.org/abs/1311.2275">
+	  Hani-Pausader-Tzvetkov-Visciglia</a>, <a href="http://arxiv.org/abs/1508.06814">Grellier-Gerard</a> and <a href="http://arxiv.org/abs/1307.5284">Haiyan</a>. The remark here is that the method to achieve these results are quite different from 
+	  one type of equations to another.<br/>
+	  
+	  In the (not complete) opposite direction is the complete integrability. In Moser's opinion, <strong>scattering implies complete integrability</strong>, which is fully explained in Section 2.4 in the 
+	  <a href="https://www.math.ucla.edu/~visan/ClayLectureNotes.pdf">notes</a>. And hence their large time behaviours can be controlled. This also serves as one motivation to study the scattering problem.
+	  Now if the system is complete integrable, we can not always control the large time behaviours of the system. For example, in the case of Szego equation, we have Lax pair (one interesting thing here is 
+	  that its induced conserved quantities consists only of integrals of arbitrarily high power of solutions, with no conserved quantities of high regularity), but we can not use them to control the size of high regularity of solution
+	   uniform in time!! However, even that the higher regularity norms can not be controlled uniformly with respect to time, the analyticity property of the initial data is still preserved under the Szego flow.
+	  It happens that there is a similar case to DKG/KdV due to S. Selberg. As far as I know, the complex analytic continuity property is also being studied under some (complete integrable) Hamiltonian flow.<br/> 
+	  
+	  The last point about complete integrability is how to verify the given system is complete integrable or not. In doing this, the commonly used method is <strong>inverse scattering method</strong>.
+	  Although there are not many (or even worse, we should say very few) complete integrable systems, using this method to seek symmetries of the given equations is not an easy job, sometimes 
+	  lead to invoke tools from complex analysis, and even these from algebraic geometry:-( Interested reader can refer to "Solitons and the inverse scattering transforms" by M. Ablowitz and H. Segur (I do not
+	  know if this is the best book, but the introduction part is very natural to me!)
+	</li>
+	<li>
+	This last point should come back to my topic. The most important result in the large time behaviour of Hamiltonian PDEs issued from random datum is the quasi-continuity... by <a href="http://arxiv.org/abs/1508.00824">Tzvetkov</a>
+	and the existence of (non-trivial, non-singular) invariance measures supported on smooth function space by <a href="http://arxiv.org/abs/1601.05055" >Mouhamadou</a>. But the approaches are quite different: the former is purely 
+	the techniques from dispersive equation and large deviation estimates while the latter relies on the combination of these dispersive techniques with the fluctuation-dissipation argument. Generalizations of these results are achieved by
+	some others..... 	
+	</li>
+</ol>
+To close this section, I would recall some <strong>physical principle</strong>: these phenomena that physically happen frequently often, always strongly draw people's attention...
+</p>
+
+
+
+<h2 style="background-color:lightblue;
+				font-family:Arial;
+				color:red;
+				text-align:left;
+				font-size:100%;"> <strong>Blow up</strong> <!--no comments -->
+</h2>
+<p>
+I think I should have put this item before the item "local Cauchy theory", since it can arise as an inverse problem of differentiation as long as we have the (differential) equation.
+For example, it has been expected the solution \(u\) to the equation \(\Delta u=f\) would have two more order regularity than that of \(f\) on the whole domain; unfortunately, this has
+been proved wrong (quite counter-intuitive)!! One wave equation/system result of this type was proved by <a href="http://arxiv.org/abs/1603.01908">Tao</a>: smooth input as a source
+can not guarantee smooth output! 
+</p>
+<p>
+The discussion in the previous paragraph arises naturally as an inverse problem of taking differentiation, which also gives us that this kind of problems is always difficult: since we 
+would like to draw global information from these local expressions of differentiations! And hence to seek the <strong>mechanism</strong>, which leads the equation to blow up and which 
+is also known as the <strong>formation of singularity</strong>, seems much more interesting or more essential in understanding the physical process described by the equations. Here we 
+take NLS to illustrate the main topics in this direction. 
+</p>
+<p>
+<ol>
+	<li><strong>Blow-up rate</strong>. NLS has a blow up criteria, that is, if the equation is not global well-posed, then it must blow up in finite time. A virial argument gives us that the lower-bound of the blow up rate
+       is \(t^{-\frac{1}{2}}\). However, the counter-example, constructed by the conformal transformation, has a blow-up rate \(t^{-1}\), much bigger than the previous blow-up rate!!
+       Another blow-up rate is the so-called <strong>log-log</strong> (see <a href="http://archive.numdam.org/ARCHIVE/SB/SB_2005-2006__48_/SB_2005-2006__48__33_0/SB_2005-2006__48__33_0.pdf">Burq</a> 
+       for a relatively old survey). Now the problem is what is <strong>exact</strong> lower-bound of blow-up rates? And more interestingly, there seems to be "quantization" in these blow-up rates!
+	</li>
+	<li><strong>Blow-up profile</strong>. There are two meanings in the word "blow-up profile": the first one is the soliton profile, while the second one is the super-position of (finite many) different 
+	scales of the same soliton. Up to present knowledge, one soliton profile can give two different blow-up rate. But nobody knows the inverse causality. Hence this topic is closely related to the blow-up rate problem.
+	 And the common problem concerning the blow-up profile is the stability, that is, the extent to which the initial data stays close to this profile can we have the blow-up 
+	profile?	And this problem is also connected to the notion 'invariant manifold', which plays an important role in the analysis of large time behaviours.	
+	</li>
+	<li><strong>Extension after blow-up time</strong>. Physically, the system is always processing, even after blow up. Thus it is natural to ask what's going on after blow up!! Up to now,
+	nobody knows how to.
+	</li>
+</ol>
+I just followed the course "Qualitative properties of KdV/NLS" by Y. Martel. At the end of the class, he said:"in the forthcoming one year or two, the main job is to construct various blow-ups!" For 
+interested readers, they can refer to the <a href="http://math.unice.fr/~praphael/Publications/cours-zurich.pdf">notes</a> for an introduction before 2009 or the <a href="http://arxiv.org/abs/1412.2375"> survey</a>
+for the recent advance.
+</p>
+
+<h2 style="background-color:lightblue;
+				font-family:Arial;
+				color:red;
+				text-align:left;
+				font-size:100%;"> <strong>Connections with some other equations</strong> <!--no comments -->
+</h2>
+I do not know so much about this subject, but I know this is a big subject. As far as I know, KdV and cubic NLS can be derived from the fluids mechanics,plasmas.... In addition to these two model equations,
+BBM, KdV-BBM, Schrodinger-KdV, Benjamin-Ono .... can also be derived from fluid equations... See the work by Koch....
+
+
+
+<p>
+I am gratefull to 郑继强 for various discussions when I was preparing/reorganizing these materials.
+</p>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
